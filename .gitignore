@@ -1,0 +1,17 @@
+
+# Arquivos e configurações locais de ferramentas
+.github/modernize/
+
+# Arquivos gerados pelo Python
+__pycache__/
+*.py[cod]
+
+# Arquivos PDF da atividade
+fontes.pdf
+prints.pdf
+
+# Arquivos temporários e configurações locais
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
